@@ -4,11 +4,11 @@ This repository contains my coursework, practice exercises, and projects related
 
 The main goal is to understand how websites and web applications are structured and developed while getting hands-on experience with different web technologies.
 
-Topics Covered
+## Topics Covered
 
-HTML – Structure of web pages
+### HTML – Structure of web pages
 
 
-Author
+## Author
 -Pritam Budhathoki
 Computer Engineering Student

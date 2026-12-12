@@ -2,7 +2,7 @@
 
 This repository contains my coursework, practice exercises, and projects related to Web Application Programming (WAP).
 
-The main goal is to understand how websites and web applications are structured and developed while getting hands-on experience with different web technologies.
+The main goal is to understand how websites and web applications are structured and developed while getting experienced with web development tools.
 
 ## Topics Covered
 

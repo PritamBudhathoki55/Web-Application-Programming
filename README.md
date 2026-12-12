@@ -9,6 +9,6 @@ The main goal is to understand how websites and web applications are structured 
 ### HTML – Structure of web pages
 
 
-## Author
+### Author
 -Pritam Budhathoki
 Computer Engineering Student

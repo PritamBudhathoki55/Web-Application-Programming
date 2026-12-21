@@ -7,6 +7,7 @@ The main goal is to understand how websites and web applications are structured 
 ## Topics Covered
 
 ### HTML – Structure of web pages
+### CSS
 
 ## The main purpose of this repository is to:
 - Practice Web Application Programming

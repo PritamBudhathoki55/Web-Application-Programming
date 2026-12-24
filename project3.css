@@ -22,6 +22,7 @@ header {
 
 /*Navigation Styling */
 nav {
+    flex-direction: column;
     display: flex;
     justify-content: center;
     gap: 15px;
@@ -33,15 +34,18 @@ nav a {
     padding: 16px;
     border-radius: 5px;
 }
+
 /* Hovering effect for navigation links */
 nav a:hover {
     background-color: black;
     color: lightblue;
 }
+
 /* Main content Styling */
-main{
-    background-color:lightgrey;
+main {
+    background-color: lightgrey;
 }
+
 /* Section Styling */
 section {
     margin: 20px;
@@ -56,6 +60,7 @@ nav {
     align-items: center;
     gap: 16px;
 }
+
 /* Card Styling */
 .card {
     background-color: rgb(202, 202, 206);
@@ -63,6 +68,7 @@ nav {
     border: 1px solid #ddd;
     border-radius: 5px;
 }
+
 /* Image Styling */
 .card img {
     width: 100%;
@@ -88,7 +94,7 @@ footer {
 }
 
 /* Responsive Design for larger screens*/
-@media (min-width:768px) {
+@media (min-width:769px) {
 
 
 
